@@ -2,7 +2,7 @@ name: CI
 
 on:
   pull_request:
-    branches: [main,develo]
+    branches: [main,develop]
   push:
     branches: [main]
 
@@ -15,7 +15,7 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - run: npm run ci
+      - run: npm ci
       - run: npm run lint
       - run: npm run test:coverage
       - run: npm run build
